@@ -1,4 +1,4 @@
-const CACHE_NAME = 'spin-pwa-v1';
+const CACHE_NAME = 'spin-pwa-v2';
 const ASSETS = [
   './',
   './index.html',
