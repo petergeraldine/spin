@@ -10,6 +10,12 @@ body {
   width: 100%;
   height: 100%;
   overflow: hidden;
+  overscroll-behavior: none;
+  touch-action: pan-x pan-y;
+  -webkit-text-size-adjust: 100%;
+  -webkit-touch-callout: none;
+  user-select: none;
+  -webkit-user-select: none;
   background-color: #0B6E4F;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 }
@@ -21,6 +27,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
+  touch-action: none;
   background-color: #0B6E4F;
   background-image:
     radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 0),
@@ -36,6 +43,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
+  touch-action: none;
 }
 
 #wheelCanvas {
@@ -44,6 +52,7 @@ body {
   width: 300px;
   height: 300px;
   border-radius: 50%;
+  touch-action: none;
 }
 
 .logo-touch-area {
@@ -58,6 +67,7 @@ body {
   align-items: center;
   justify-content: center;
   cursor: pointer;
+  touch-action: none;
   box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
   transition: transform 0.12s ease;
 }
@@ -72,4 +82,6 @@ body {
   object-fit: contain;
   pointer-events: none;
   user-select: none;
+  -webkit-user-select: none;
+  -webkit-user-drag: none;
 }
